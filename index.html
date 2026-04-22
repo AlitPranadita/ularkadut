@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game Modern</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- MENU -->
+    <div id="menu">
+      <h1>🐍 Snake Game</h1>
+      <p class="subtitle">Modern Snake Game • Neon Edition</p>
+      <button id="startBtn">Start Game</button>
+    </div>
+
+  <!-- GAME -->
+    <div class="container" id="game" style="display: none;">
+      <div class="hud">
+          <div class="score-box">
+            <span>Score</span>
+            <h2 id="score">0</h2>
+           </div>
+           <div class="score-box">
+              <span>High Score</span>
+              <h2 id="highScore">0</h2>
+          </div>
+      </div>
+      <div id="board"></div>
+
+    <!-- MOBILE CONTROL -->
+    <div id="controls">
+      <button class="ctrl-btn" data-dir="up">⬆️</button>
+      <div>
+        <button class="ctrl-btn" data-dir="left">⬅️</button>
+        <button class="ctrl-btn" data-dir="down">⬇️</button>
+        <button class="ctrl-btn" data-dir="right">➡️</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GAME OVER -->
+  <div id="gameOverScreen" style="display: none;">
+    <div class="gameover-card">
+      <h1>💀</h1>
+      <h1>GAME OVER</h1>
+      <p>Your Score</p>
+      <h2 id="finalScore"></h2>
+
+      <button id="restartBtn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
